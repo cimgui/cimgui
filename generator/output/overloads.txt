@@ -170,9 +170,15 @@ igImMin	3
 1	int	igImMin_Int (int,int)
 2	float	igImMin_Float (float,float)
 3	ImVec2	igImMin_Vec2 (const ImVec2,const ImVec2)
+igImMod	2
+1	float	igImMod_Float (float,float)
+2	double	igImMod_double (double,double)
 igImPow	2
 1	float	igImPow_Float (float,float)
 2	double	igImPow_double (double,double)
+igImRoundSigned	2
+1	float	igImRoundSigned_Float (float)
+2	ImVec2	igImRoundSigned_Vec2 (const ImVec2)
 igImRsqrt	2
 1	float	igImRsqrt_Float (float)
 2	double	igImRsqrt_double (double)
@@ -317,4 +323,4 @@ igValue	4
 2	void	igValue_Int (const char*,int)
 3	void	igValue_Uint (const char*,unsigned int)
 4	void	igValue_Float (const char*,float,const char*)
-222 overloaded
+226 overloaded
